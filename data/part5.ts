@@ -257,7 +257,7 @@ export const part5: ManualPart = {
         "",
         "**22.1 Alertas Críticas**",
         "Banner rojo si hay:",
-        "• 🔴 **SOBRECARGA:** Peso array excede 90% SWL.",
+        "• 🔴 **RIGGING CRÍTICO:** Uso de la capacidad por punto > 80 % (el punto más cargado).",
         "• 🔴 **PELIGRO ELÉCTRICO:** Sin tierra física verificada.",
         "• 🔴 **DESBALANCE FASES:** Neutro > 20A.",
         "• 🔴 **RED SATURADA:** Dante/AVB > 1Gbps.",
